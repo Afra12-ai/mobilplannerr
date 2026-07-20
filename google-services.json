@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "98513173429",
+    "project_id": "mobil-planner",
+    "storage_bucket": "mobil-planner.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:98513173429:android:aad0b660988335e76337fc",
+        "android_client_info": {
+          "package_name": "com.example.mobileplaner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8x7KnAAOzQUQlX2NS-v80QBOLx3qwlMc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
